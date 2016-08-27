@@ -5,6 +5,9 @@
 
 Pretty much any ESP8266 board with a built-in USB-serial converter will do. It's possible to work with ESP8266 modules that aren't packaged with USB-serial converters, but if you're comfortable with that then you're probably not the target audience for this tutorial :)
 
+Here are a couple boards we specifically recommend, along with details on where to buy them and how to set them up for this tutorial:
+* [Gizwits Witty](Gizwits-Witty)
+
 ### Gizwits Witty
   * [$5 on AliExpress](http://www.aliexpress.com/item/10PCS-LOT-ESP8266-serial-WIFI-model-ESP-14-Authenticity-Guaranteed/32592556329.html)
   * [$12 on Amazon](https://www.amazon.com/Wangdd22-ESP8266-Development-ESP-12F-nodemcu/dp/B01EJ734CA)
