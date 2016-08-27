@@ -27,3 +27,38 @@ Recommended ESP8266 Modules:
 
 If you're using any module other than the [Gizwits Witty](Gizwits-Witty), then you should follow the [breadboard setup guide](Breadboard-Setup-Guide) to hook up all your parts the right way.
 
+
+# Lessons
+
+* Lesson 1 - Arduino Software Setup
+  * Get your Arduino development set up
+* Lesson 2 - ESP8266 Hello World
+  * Upload an Arduino sketch to your ESP8266 to blink an LED
+* Lesson 3 - ESP8266 WiFi Setup
+  * Connect your ESP8266 to WiFi and ping it
+* Lesson 4 - ESP8266 MQTT Publish
+  * Make your ESP8266 publish a message to an MQTT server
+* Lesson 5 - HTML/CSS/Javascript Hello World
+  * Make a simple webpage
+* Lesson 6 - Javascript MQTT Subscribe
+  * Make your webpage subscribe to messages from an MQTT server
+* Lesson 7 - Javascript MQTT Publish
+  * Make your webpage publish messages to an MQTT server
+* Lesson 8 - ESP8266 MQTT Subscribe
+  * Make your ESP8266 subscribe to messages from an MQTT server
+* Lesson 9 - MQTT Messaging Protocol
+  * Invent a convention for letting your ESP8266 and webpage talk to each other
+* Lesson 10 - IoT Button
+  * Make your ESP8266 publish a "button push message" each time a physical button is pressed
+  * Make your webpage display an alert each time it receives a "button push message"
+* Lesson 11 - IoT LED
+  * Make your webpage publish a "control LED message" each time a HTML button is pressed 
+  * Make your ESP8266 control its LED each time it receives a "control LED message"
+* Lesson 12 - IoT Sensor
+  * Make your ESP8266 publish a "light sensor reading message" every 5 seconds with the value of the light sensor
+  * Make your webpage update with the latest value of the light sensor each time it receives a "light sensor reading message"
+
+
+
+
+
